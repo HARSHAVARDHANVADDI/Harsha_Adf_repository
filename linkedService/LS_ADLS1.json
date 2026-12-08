@@ -1,0 +1,10 @@
+{
+	"name": "LS_ADLS1",
+	"properties": {
+		"annotations": [],
+		"type": "AzureBlobFS",
+		"typeProperties": {
+			"url": "https://myprojectadlsgen2.dfs.core.windows.net/"
+		}
+	}
+}
